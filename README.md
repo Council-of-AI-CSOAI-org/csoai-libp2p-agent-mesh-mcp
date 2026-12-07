@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/meok-libp2p-agent-mesh-mcp -->
-[![MCP Scorecard: 86/100](https://img.shields.io/badge/proofof.ai-86%2F100-5b21b6)](https://proofof.ai/scorecard/meok-libp2p-agent-mesh-mcp.html)
 
 # Meok Libp2P Agent Mesh MCP
 mcp-name: io.github.CSOAI-ORG/meok-libp2p-agent-mesh-mcp
@@ -7,7 +6,7 @@ mcp-name: io.github.CSOAI-ORG/meok-libp2p-agent-mesh-mcp
 # MEOK libp2p Agent Mesh MCP
 
 [![MEOK AI Labs](https://img.shields.io/badge/MEOK-AI%20Labs-667eea)](https://meok.ai)
-[![EU AI Act](https://img.shields.io/badge/EU%20AI%20Act-Compliant-22c55e)](https://councilof.ai)
+[![CSOAI — Measurement, not certification](https://img.shields.io/badge/CSOAI-Measurement%2C%20not%20certification-16a34a)](https://councilof.ai/board/)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PyPI](https://img.shields.io/badge/PyPI-Install-3775a9)](https://pypi.org/project/meok_libp2p_agent_mesh_mcp/)
 
