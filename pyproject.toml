@@ -20,8 +20,8 @@ classifiers = [
 dependencies = ["mcp[cli]>=1.3.0", "cryptography>=42.0"]
 
 [project.urls]
-Homepage = "https://meok.ai/a2a"
-Repository = "https://github.com/CSOAI-ORG/meok-libp2p-agent-mesh-mcp"
+Homepage = "https://meok.ai"
+Repository = "https://github.com/Council-of-AI-CSOAI-org/csoai-libp2p-agent-mesh-mcp"
 
 [project.scripts]
 meok-libp2p-agent-mesh-mcp = "server:main"
